@@ -21,6 +21,24 @@ import type { Faq } from "@/lib/types";
 
 const site = getSite();
 
+// export const metadata: Metadata = staticPageMetadata({
+//   title: `${site.name} | ${site.tagline}`,
+//   description: site.description,
+//   path: "/",
+//   imageKey: "hero",
+// });
+// export const metadata: Metadata = staticPageMetadata({
+//   title: `${site.name} | ${site.tagline}`,
+//   description: site.description,
+//   path: "/",
+//   imageKey: "hero",
+// });
+// export const metadata: Metadata = staticPageMetadata({
+//   title: `${site.name} | ${site.tagline}`,
+//   description: site.description,
+//   path: "/",
+//   imageKey: "hero",
+// });
 export const metadata: Metadata = staticPageMetadata({
   title: `${site.name} | ${site.tagline}`,
   description: site.description,
